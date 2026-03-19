@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: "Manrope", sans-serif;
+}
+
+body {
+  @apply min-h-screen bg-slate-950 text-slate-100;
+  background-image:
+    radial-gradient(circle at top left, rgba(88, 214, 197, 0.18), transparent 30%),
+    radial-gradient(circle at top right, rgba(246, 183, 60, 0.12), transparent 28%),
+    linear-gradient(180deg, #07101a 0%, #091523 45%, #0c1624 100%);
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+.glass-panel {
+  @apply rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl shadow-glow;
+}
+
+.section-title {
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 0.06em;
+}
+
+.metric-chip {
+  @apply inline-flex items-center rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold tracking-wide text-slate-300;
+}

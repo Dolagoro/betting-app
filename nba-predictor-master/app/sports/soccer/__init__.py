@@ -1,0 +1,1 @@
+"""Soccer sport adapters."""
